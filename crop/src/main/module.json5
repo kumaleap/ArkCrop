@@ -1,0 +1,3 @@
+{
+  "module": { "name": "crop", "type": "har", "deviceTypes": ["phone", "tablet", "2in1"] }
+}

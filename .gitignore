@@ -1,0 +1,20 @@
+.hvigor/
+.idea/
+oh_modules/
+build/
+local.properties
+.DS_Store
+BuildProfile.ets
+
+# Keep the README's guides visible when a global Git ignore excludes docs.
+!/docs/
+!/docs/DEVELOPMENT.md
+!/docs/PUBLISH.md
+
+# The root build profile contains local signing paths and credentials.
+/build-profile.json5
+*.p12
+*.p7b
+*.cer
+*.csr
+*.jks

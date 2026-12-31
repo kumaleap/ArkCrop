@@ -1,0 +1,7 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "ArkCrop 真机演示",
+  "main": "",
+  "dependencies": { "@ark/crop": "file:../crop" }
+}

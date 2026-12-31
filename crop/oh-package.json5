@@ -1,0 +1,31 @@
+{
+  "name": "@ark/crop",
+  "version": "1.0.0",
+  "description": "HarmonyOS ArkTS 图片裁剪库，支持单图与多图裁剪、圆形头像、手势缩放与旋转、EXIF 方向校正和 JPEG、透明 PNG 导出",
+  "main": "Index.ets",
+  "author": {
+    "name": "ark",
+    "url": "https://github.com/kumaleap"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/kumaleap/ArkCrop.git",
+  "keywords": [
+    "图片裁剪",
+    "多图裁剪",
+    "圆形头像",
+    "图片编辑",
+    "image",
+    "crop",
+    "arkcrop"
+  ],
+  "bugs": {
+    "url": "https://github.com/kumaleap/ArkCrop/issues"
+  },
+  "homepage": "https://github.com/kumaleap/ArkCrop#readme",
+  "engines": {
+    "harmonyos": ">=5.0.0"
+  },
+  "compileSdkVersion": 21,
+  "compatibleSdkVersion": 12,
+  "dependencies": {}
+}

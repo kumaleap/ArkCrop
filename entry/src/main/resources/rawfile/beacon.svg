@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+ <defs>
+  <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+   <stop offset="0%" stop-color="#126888"/><stop offset="100%" stop-color="#a0e9dd"/>
+  </linearGradient>
+  <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+   <stop offset="0%" stop-color="#2daab0"/><stop offset="100%" stop-color="#052f52"/>
+  </linearGradient>
+ </defs>
+ <path d="M0 0H1000V1500H0Z" fill="url(#sky)"/>
+ <circle cx="697" cy="346" r="196" fill="#ffebac"/>
+ <path d="M0 568L173 548 315 556 550 529 780 575 380 566 94 584 0 576ZM542 466L694 437 780 448 950 426 1000 464Z" fill="#fff7db"/>
+ <path d="M0 948L344 796 581 878 752 820 873 849 1000 782V1050H0Z" fill="#508fa1"/>
+ <path d="M0 924H1000V1500H0Z" fill="url(#sea)"/>
+ <path d="M432 969L938 964 704 978 729 988 478 983ZM806 1067L954 1041 1000 1057 947 1079 799 1083ZM257 1130L708 1116 595 1133 667 1141 341 1150ZM729 1342L947 1330 846 1349Z" fill="#82d8cd"/>
+ <path d="M0 768L259 738 451 829 670 861 774 926 696 1001 479 1072 182 1130 0 1260Z" fill="#25465a"/>
+ <path d="M0 747L259 709 465 752 677 855 377 832 208 874 0 845Z" fill="#73a77c"/>
+ <path d="M0 835L237 850 349 907 490 950 161 1066 0 1180Z" fill="#143148"/>
+ <path d="M249 785L284 384H384L428 785Z" fill="#fff4ca"/>
+ <path d="M347 384H384L428 785H350Z" fill="#dbbca7"/>
+ <path d="M274 490H397L406 578H266ZM258 665H416L424 749H251Z" fill="#ca423a"/>
+ <path d="M252 400V373H278V274H390V373H415V400ZM297 450V421H314V450ZM303 637V598H322V637ZM309 785V738Q328 709 347 738V785Z" fill="#163748"/>
+ <path d="M253 280L330 215 417 280Z" fill="#d75343"/>
+ <path d="M293 296H321V355H293ZM337 296H375V355H337Z" fill="#ffdf74"/>
+ <path d="M800 865V995H722ZM813 896V995H891Z" fill="#fffbda"/>
+ <path d="M711 1000H902L867 1024H743Z" fill="#12324b"/>
+ <path d="M0 1279L196 1199 308 1232 489 1363 1000 1444V1500H0Z" fill="#0b2638"/>
+ <path d="M499 207Q536 163 570 203Q611 152 658 173Q605 173 574 224Q540 186 499 207ZM720 623Q740 587 783 619Q815 580 851 603Q804 594 785 636Q753 606 720 623Z" fill="#15364a"/>
+</svg>
